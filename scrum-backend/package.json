@@ -1,0 +1,36 @@
+{
+  "name": "scrum-backend-v1",
+  "version": "1.0.0",
+  "description": "Backend API para gestión de proyectos Scrum",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "scrum",
+    "api",
+    "nodejs"
+  ],
+  "author": "Equipo Scrum",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^6.7.0",
+    "helmet": "^7.0.0",
+    "jsonwebtoken": "^9.0.0",
+    "mysql2": "^3.20.0",
+    "validator": "^13.9.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "supertest": "^7.1.1",
+    "vitest": "^3.2.4"
+  }
+}
